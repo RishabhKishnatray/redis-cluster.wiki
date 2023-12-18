@@ -1,4 +1,4 @@
-# Redis Master Setup
+## Redis Setup
 For setup Redis you need to install some dependency on you server
 
 ## Download dependency of redis
