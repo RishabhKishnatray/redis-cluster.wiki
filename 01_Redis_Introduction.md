@@ -28,4 +28,4 @@ In Redis, master-slave replication is a feature that allows you to create copies
 
 ## **Problem Statement**
 
-We need to set up Redis master-slave replication and ensure the seamless replication of data between them. In the event of the Redis master node going down, the Redis slave should automatically be promoted as the master to maintain uninterrupted service.
+We need to set up Redis master-slave replication and ensure the seamless replication of data between them.
