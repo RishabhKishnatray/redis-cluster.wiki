@@ -17,7 +17,7 @@ sudo apt-get update
 sudo apt-get install redis -y
 ```
 
-## After installing the redis, Now you can check the redis installation by login into the redis-cli
+## After installing, Now you can check the redis by login into the redis-cli
 ```
 sudo systemctl start redis-server
 redis-cli ping
