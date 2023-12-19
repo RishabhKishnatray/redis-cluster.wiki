@@ -15,17 +15,7 @@ In Redis, master-slave replication is a feature that allows you to create copies
 * Slave nodes are copies of the master node. They replicate the data from the master.
 * Slaves are read-only by default, meaning they can handle read operations but not write operations.
 
-## **Replication Process**
-
-* The master node continuously sends a stream of commands to its slave nodes, keeping them updated with the latest changes to the dataset.
-* The replication process occurs asynchronously, and slaves might lag behind the master, but they eventually catch up.
-
-###  **Use Cases**
-
-* **High Availability**: If the master node fails, one of the slaves can be promoted to master, ensuring continuity of service.
-* **Load Balancing**:    Distribute read operations among multiple slave nodes, reducing the load on the master node.
-* **Data Redundancy**:   Protect against data loss by having multiple copies of the dataset.
 
 ## **Problem Statement**
 
-We need to set up Redis master-slave replication and ensure the seamless replication of data between them.
+We need to setup Redis three master and three slave and ensure the seamless replication of data between them.
