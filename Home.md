@@ -1,1 +1,1 @@
-Welcome to the redis-cluster wiki!
+Welcome to the redis-cluster setup three master and three slave wiki!
